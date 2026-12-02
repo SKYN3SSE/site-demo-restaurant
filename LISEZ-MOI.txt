@@ -1,0 +1,11 @@
+Photos a ajouter dans ce dossier (format JPG, environ 800 x 1000 px, moins de 200 Ko chacune) :
+
+veloute-potimarron.jpg
+betterave-chevre.jpg
+risotto-cepes.jpg
+cabillaud-celeri.jpg
+tarte-poires.jpg
+mousse-chocolat.jpg
+
+Le nom doit etre identique, en minuscules. Compressez les images avec squoosh.app.
+Pour un vrai client, utilisez ses propres photos. Sinon, Unsplash ou Pexels (verifiez la licence).

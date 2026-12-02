@@ -72,3 +72,24 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   *{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+/* Galerie : les photos se dévoilent au scroll */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem 1.5rem}
+.gallery figure:nth-child(3n+2){margin-top:3rem}
+.frame{position:relative;aspect-ratio:4/5;background:var(--mist);overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.no-img .frame::after{content:"Photo à ajouter";position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:.9rem}
+.gallery figcaption{margin-top:.75rem;font:400 1.05rem var(--serif)}
+
+.js .gallery figure{opacity:0;transition:opacity .6s ease var(--d,0s)}
+.js .gallery .frame{clip-path:inset(100% 0 0 0);transition:clip-path 1.1s cubic-bezier(.65,0,.35,1) var(--d,0s)}
+.js .gallery img{transform:scale(1.18);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .gallery figure.in{opacity:1}
+.js .gallery figure.in .frame{clip-path:inset(0)}
+.js .gallery figure.in img{transform:none}
+
+@media (max-width:720px){
+  .gallery{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}
+  .gallery figure:nth-child(3n+2){margin-top:0}
+  .gallery figure:nth-child(even){margin-top:2rem}
+}

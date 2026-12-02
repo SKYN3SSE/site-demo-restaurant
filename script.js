@@ -40,3 +40,25 @@ form.addEventListener('submit', e => {
   form.reset();
   form.elements.personnes.value = 2;
 });
+
+// Galerie : les photos apparaissent une à une pendant le défilement
+document.documentElement.classList.add('js');
+const figures = document.querySelectorAll('.gallery figure');
+
+figures.forEach((fig, i) => {
+  fig.style.setProperty('--d', (i % 3) * 0.15 + 's');
+  const img = fig.querySelector('img');
+  const missing = () => fig.classList.add('no-img');
+  img.addEventListener('error', missing);
+  if (img.complete && img.naturalWidth === 0 && img.currentSrc) missing();
+});
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+figures.forEach(fig => io.observe(fig));

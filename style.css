@@ -1,0 +1,74 @@
+:root{
+  --bg:#fbfbf9; --ink:#1b211d; --muted:#5d665f; --sage:#51694f; --mist:#e9ede6; --line:#d6dbd3;
+  --serif:'Fraunces',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+  padding:1rem clamp(1.25rem,5vw,4rem);background:rgba(251,251,249,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font:300 1.5rem var(--serif);text-decoration:none;letter-spacing:.02em}
+.nav nav{display:flex;gap:1.75rem}
+.nav nav a{text-decoration:none;font-size:.95rem;color:var(--muted);padding:.25rem 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.nav nav a:hover{color:var(--ink);border-color:var(--sage)}
+
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  padding:4rem clamp(1.25rem,5vw,4rem);max-width:70rem;margin:auto}
+.hero h1{font:300 clamp(5rem,18vw,13rem)/.9 var(--serif);letter-spacing:-.03em;color:var(--sage)}
+.lead{max-width:32rem;margin:2rem 0;font-size:1.25rem;color:var(--muted)}
+.hero h1,.hero .lead,.hero .btn{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead{animation-delay:.15s}.hero .btn{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;padding:.85rem 1.75rem;
+  font:500 1rem var(--sans);text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--sage)}
+
+.section{max-width:70rem;margin:auto;padding:5rem clamp(1.25rem,5vw,4rem);border-top:1px solid var(--line)}
+h2{font:300 clamp(2rem,5vw,3rem)/1.1 var(--serif);margin-bottom:1rem}
+h3{font:400 1.2rem var(--serif)}
+.intro{color:var(--muted);max-width:36rem;margin-bottom:2.5rem}
+
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{background:none;border:1px solid var(--line);padding:.55rem 1.25rem;font:500 .95rem var(--sans);color:var(--muted);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s}
+.tab:hover{border-color:var(--sage);color:var(--ink)}
+.tab.active{background:var(--sage);border-color:var(--sage);color:#fff}
+.panel{max-width:44rem;animation:fade .35s ease}
+.panel[hidden]{display:none}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.panel article{display:flex;justify-content:space-between;gap:1.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.panel article p{color:var(--muted);font-size:.98rem}
+.panel article span{font-weight:500;white-space:nowrap}
+
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:52rem}
+
+form{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem;max-width:40rem}
+label{display:flex;flex-direction:column;gap:.35rem;font-size:.95rem;color:var(--muted)}
+input,select{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);padding:.7rem .8rem;border-radius:0}
+input:focus,select:focus{outline:2px solid var(--sage);outline-offset:0;border-color:var(--sage)}
+input.error,select.error{border-color:#a33}
+form .btn,#msg{grid-column:1/-1}
+form .btn{justify-self:start}
+#msg{min-height:1.5rem;color:var(--sage)}
+#msg.error{color:#a33}
+
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:52rem}
+.infos h3{margin-bottom:.5rem}.infos p{margin-bottom:1rem;color:var(--muted)}
+
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:2rem clamp(1.25rem,5vw,4rem);
+  background:var(--mist);color:var(--muted);font-size:.9rem}
+
+@media (max-width:720px){
+  .nav{flex-direction:column;gap:.5rem;align-items:flex-start}
+  .nav nav{gap:1rem;flex-wrap:wrap}
+  .story,.infos,form{grid-template-columns:1fr}
+  .section{padding:3.5rem 1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}

@@ -93,3 +93,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   .gallery figure:nth-child(3n+2){margin-top:0}
   .gallery figure:nth-child(even){margin-top:2rem}
 }
+
+/* Démo : formulaire relié et mention */
+.hp{position:absolute;left:-9999px;opacity:0}
+.demo{display:block;margin-top:.5rem;font-size:.9rem;font-style:italic}
+button:disabled{opacity:.6;cursor:wait}

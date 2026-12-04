@@ -94,8 +94,13 @@
 
   <section id="reserver" class="section">
     <h2>Réserver</h2>
-    <p class="intro">Réponse par e-mail sous quelques heures. Pour plus de 8 personnes, appelez-nous.</p>
+    <p class="intro">Réponse par e-mail sous quelques heures. Pour plus de 8 personnes, appelez-nous.<span class="demo">Site de démonstration : votre demande est envoyée à son créateur, aucune table n’est réservée.</span></p>
     <form id="resa" novalidate>
+      <!-- À MODIFIER : remplacez VOTRE_CLE_ICI par votre clé Web3Forms (la même que pour le portfolio) -->
+      <input type="hidden" name="access_key" value="VOTRE_CLE_ICI">
+      <input type="hidden" name="subject" value="Nouvelle réservation (démo Sauge)">
+      <input type="hidden" name="from_name" value="Démo restaurant Sauge">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
       <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
       <label>Date<input type="date" name="date" required></label>
@@ -130,7 +135,7 @@
 
 <footer>
   <p>© 2026 Sauge. Site de démonstration.</p>
-  <p><a href="#">Mentions légales</a></p>
+  <p>Site de démonstration réalisé par <a href="https://skyn3sse.github.io/">Roan</a></p>
 </footer>
 
 <script src="script.js"></script>

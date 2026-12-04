@@ -98,3 +98,36 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 .hp{position:absolute;left:-9999px;opacity:0}
 .demo{display:block;margin-top:.5rem;font-size:.9rem;font-style:italic}
 button:disabled{opacity:.6;cursor:wait}
+
+/* Menu mobile */
+.burger{display:none;width:2.6rem;height:2.6rem;border:0;background:none;cursor:pointer;position:relative;color:inherit}
+.burger span,.burger span::before,.burger span::after{position:absolute;height:2px;background:currentColor;content:"";transition:transform .25s}
+.burger span{top:50%;left:.55rem;right:.55rem}
+.burger span::before{top:-7px;left:0;right:0}
+.burger span::after{top:7px;left:0;right:0}
+.nav.open .burger span{background:transparent}
+.nav.open .burger span::before{transform:translateY(7px) rotate(45deg)}
+.nav.open .burger span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* Statut ouvert / fermé */
+.status{display:inline-flex;align-items:center;gap:.55rem;margin:-1rem 0 2rem;padding:.4rem .95rem;font-size:.95rem;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:99px}
+.status .dot{width:.55rem;height:.55rem;border-radius:50%;background:#b9bab2}
+.status.open{color:var(--ink)}
+.status.open .dot{background:#3f8f4f;box-shadow:0 0 0 4px rgba(63,143,79,.16)}
+
+/* Filtre végétarien */
+.veg{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;font:500 .72rem var(--sans);color:var(--sage);border:1px solid var(--sage);border-radius:99px;vertical-align:middle}
+.veg-toggle{display:inline-flex;align-items:center;gap:.55rem;margin:-.5rem 0 1.75rem;font-size:.95rem;color:var(--muted);cursor:pointer}
+.veg-toggle input{accent-color:var(--sage);width:1.1rem;height:1.1rem}
+.veg-only .panel article:not([data-veg]){display:none}
+
+/* Réservation selon les horaires */
+.hint{min-height:1.2em;font-size:.85rem;color:var(--sage)}
+
+@media (max-width:720px){
+  .nav{flex-direction:row;align-items:center}
+  .burger{display:block}
+  .nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:.25rem 1.25rem 1rem;background:var(--bg);border-bottom:1px solid var(--line)}
+  .nav.open nav{display:flex}
+  .nav nav a{padding:.8rem 0;font-size:1rem;border-bottom:1px solid var(--line)}
+}

@@ -8,13 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sauge – Cuisine de saison">
+<meta property="og:description" content="Cuisine de saison, produits locaux, carte renouvelée chaque semaine. Réservez votre table en ligne.">
+<meta property="og:url" content="https://roan-web.github.io/site-demo-restaurant/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
   <a href="#accueil" class="logo">Sauge</a>
-  <nav aria-label="Navigation principale">
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+  <nav id="menu" aria-label="Navigation principale">
     <a href="#accueil">Accueil</a>
     <a href="#galerie">Les plats</a>
     <a href="#carte">La carte</a>
@@ -28,6 +34,7 @@
   <section id="accueil" class="hero">
     <h1>Sauge</h1>
     <p class="lead">Une cuisine de saison, simple et précise, avec des produits cueillis à moins de 50 km.</p>
+    <p class="status" id="status"><span class="dot"></span><span>Horaires d’ouverture</span></p>
     <a class="btn" href="#reserver">Réserver une table</a>
   </section>
 
@@ -55,32 +62,34 @@
       <button role="tab" class="tab" aria-selected="false" aria-controls="boissons" id="t-boissons">Boissons</button>
     </div>
 
+    <label class="veg-toggle"><input type="checkbox" id="veg"> Afficher uniquement les plats végétariens</label>
+
     <div class="panel active" id="entrees" role="tabpanel" aria-labelledby="t-entrees">
-      <article><div><h3>Velouté de potimarron</h3><p>Huile de noisette, graines torréfiées</p></div><span>9 €</span></article>
-      <article><div><h3>Betterave rôtie</h3><p>Chèvre frais, noix, vinaigre de cidre</p></div><span>11 €</span></article>
-      <article><div><h3>Œuf mollet</h3><p>Crème de champignons, croûtons au beurre noisette</p></div><span>10 €</span></article>
+      <article data-veg><div><h3>Velouté de potimarron <span class="veg">Végé</span></h3><p>Huile de noisette, graines torréfiées</p></div><span>9 €</span></article>
+      <article data-veg><div><h3>Betterave rôtie <span class="veg">Végé</span></h3><p>Chèvre frais, noix, vinaigre de cidre</p></div><span>11 €</span></article>
+      <article data-veg><div><h3>Œuf mollet <span class="veg">Végé</span></h3><p>Crème de champignons, croûtons au beurre noisette</p></div><span>10 €</span></article>
       <article><div><h3>Tartare de truite</h3><p>Pomme verte, aneth, citron</p></div><span>13 €</span></article>
     </div>
 
     <div class="panel" id="plats" role="tabpanel" aria-labelledby="t-plats" hidden>
-      <article><div><h3>Risotto aux cèpes</h3><p>Parmesan 24 mois, persil plat</p></div><span>21 €</span></article>
+      <article data-veg><div><h3>Risotto aux cèpes <span class="veg">Végé</span></h3><p>Parmesan 24 mois, persil plat</p></div><span>21 €</span></article>
       <article><div><h3>Dos de cabillaud</h3><p>Purée de céleri, beurre blanc au citron</p></div><span>24 €</span></article>
       <article><div><h3>Poulet fermier rôti</h3><p>Légumes racines, jus corsé à la sauge</p></div><span>22 €</span></article>
       <article><div><h3>Onglet de bœuf</h3><p>Pommes de terre grenaille, sauce échalote</p></div><span>26 €</span></article>
     </div>
 
     <div class="panel" id="desserts" role="tabpanel" aria-labelledby="t-desserts" hidden>
-      <article><div><h3>Tarte fine aux poires</h3><p>Crème d'amande, glace vanille</p></div><span>9 €</span></article>
-      <article><div><h3>Mousse au chocolat noir</h3><p>Fleur de sel, huile d'olive</p></div><span>8 €</span></article>
-      <article><div><h3>Panna cotta</h3><p>Coulis de fruits rouges</p></div><span>8 €</span></article>
-      <article><div><h3>Assiette de fromages</h3><p>Trois fromages affinés de la région</p></div><span>11 €</span></article>
+      <article data-veg><div><h3>Tarte fine aux poires</h3><p>Crème d'amande, glace vanille</p></div><span>9 €</span></article>
+      <article data-veg><div><h3>Mousse au chocolat noir</h3><p>Fleur de sel, huile d'olive</p></div><span>8 €</span></article>
+      <article data-veg><div><h3>Panna cotta</h3><p>Coulis de fruits rouges</p></div><span>8 €</span></article>
+      <article data-veg><div><h3>Assiette de fromages</h3><p>Trois fromages affinés de la région</p></div><span>11 €</span></article>
     </div>
 
     <div class="panel" id="boissons" role="tabpanel" aria-labelledby="t-boissons" hidden>
-      <article><div><h3>Vins au verre</h3><p>Blanc, rouge ou rosé, sélection du moment</p></div><span>5 à 7 €</span></article>
-      <article><div><h3>Bière artisanale</h3><p>Pression locale, 25 cl</p></div><span>4,50 €</span></article>
-      <article><div><h3>Limonade maison</h3><p>Citron, sauge, eau pétillante</p></div><span>4 €</span></article>
-      <article><div><h3>Café ou thé</h3><p>Torréfaction locale</p></div><span>2,50 €</span></article>
+      <article data-veg><div><h3>Vins au verre</h3><p>Blanc, rouge ou rosé, sélection du moment</p></div><span>5 à 7 €</span></article>
+      <article data-veg><div><h3>Bière artisanale</h3><p>Pression locale, 25 cl</p></div><span>4,50 €</span></article>
+      <article data-veg><div><h3>Limonade maison</h3><p>Citron, sauge, eau pétillante</p></div><span>4 €</span></article>
+      <article data-veg><div><h3>Café ou thé</h3><p>Torréfaction locale</p></div><span>2,50 €</span></article>
     </div>
   </section>
 
@@ -103,7 +112,7 @@
       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
       <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
-      <label>Date<input type="date" name="date" required></label>
+      <label>Date<input type="date" name="date" required><small class="hint" id="date-hint"></small></label>
       <label>Heure
         <select name="heure" required>
           <option value="">Choisir</option>
@@ -135,7 +144,7 @@
 
 <footer>
   <p>© 2026 Sauge. Site de démonstration.</p>
-  <p>Site de démonstration réalisé par <a href="https://skyn3sse.github.io/">Roan</a></p>
+  <p>Site de démonstration réalisé par <a href="https://roan-web.github.io/">Roan</a></p>
 </footer>
 
 <script src="script.js"></script>

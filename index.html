@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sauge – Cuisine de saison</title>
 <meta name="description" content="Sauge, restaurant de cuisine de saison. Produits locaux, carte courte, menu renouvelé chaque semaine. Réservez votre table en ligne.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sauge – Cuisine de saison">
 <meta property="og:description" content="Cuisine de saison, produits locaux, carte renouvelée chaque semaine. Réservez votre table en ligne.">
 <meta property="og:url" content="https://roan-web.github.io/site-demo-restaurant/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,130 +21,166 @@
   <a href="#accueil" class="logo">Sauge</a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
   <nav id="menu" aria-label="Navigation principale">
-    <a href="#accueil">Accueil</a>
-    <a href="#galerie">Les plats</a>
     <a href="#carte">La carte</a>
+    <a href="#galerie">Les plats</a>
     <a href="#histoire">Notre histoire</a>
-    <a href="#reserver">Réserver</a>
-    <a href="#infos">Infos pratiques</a>
+    <a href="#infos">Infos</a>
+    <a href="#reserver" class="nav-cta">Réserver</a>
   </nav>
 </header>
 
 <main>
   <section id="accueil" class="hero">
-    <h1>Sauge</h1>
-    <p class="lead">Une cuisine de saison, simple et précise, avec des produits cueillis à moins de 50 km.</p>
-    <p class="status" id="status"><span class="dot"></span><span>Horaires d’ouverture</span></p>
-    <a class="btn" href="#reserver">Réserver une table</a>
+    <div>
+      <p class="eyebrow">Cuisine de saison · produits locaux</p>
+      <h1 class="title" aria-label="Sauge"><span aria-hidden="true" style="--i:0">S</span><span aria-hidden="true" style="--i:1">a</span><span aria-hidden="true" style="--i:2">u</span><span aria-hidden="true" style="--i:3">g</span><span aria-hidden="true" style="--i:4">e</span></h1>
+      <p class="lead">Une cuisine simple et précise, avec des produits cueillis à moins de 50 km. La carte change chaque semaine, au rythme du marché.</p>
+      <p class="status" id="status"><span class="dot"></span><span>Horaires d’ouverture</span></p>
+      <div class="actions">
+        <a class="btn" href="#reserver">Réserver une table</a>
+        <a class="link" href="#carte">Découvrir la carte</a>
+      </div>
+    </div>
+    <svg class="branch" viewBox="0 0 300 420" aria-hidden="true">
+    <path class="draw" pathLength="1" style="--d:.2s" d="M150 412C150 330 138 262 158 182S172 64 150 12"/>
+    <g transform="translate(150 352) rotate(-150) scale(1.1)"><path class="leaf draw" pathLength="1" style="--d:0.5s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:0.9s" d="M8 0H80"/></g>
+    <g transform="translate(148 300) rotate(-28) scale(1.05)"><path class="leaf draw" pathLength="1" style="--d:0.7s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:1.1s" d="M8 0H80"/></g>
+    <g transform="translate(151 246) rotate(-152) scale(0.95)"><path class="leaf draw" pathLength="1" style="--d:0.9s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:1.3s" d="M8 0H80"/></g>
+    <g transform="translate(157 192) rotate(-32) scale(0.9)"><path class="leaf draw" pathLength="1" style="--d:1.1s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:1.5s" d="M8 0H80"/></g>
+    <g transform="translate(162 138) rotate(-150) scale(0.8)"><path class="leaf draw" pathLength="1" style="--d:1.3s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:1.7s" d="M8 0H80"/></g>
+    <g transform="translate(160 88) rotate(-36) scale(0.7)"><path class="leaf draw" pathLength="1" style="--d:1.5s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:1.9s" d="M8 0H80"/></g>
+    <g transform="translate(152 42) rotate(-95) scale(0.55)"><path class="leaf draw" pathLength="1" style="--d:1.7s" d="M0 0C22-26 68-26 90 0 68 26 22 26 0 0Z"/><path class="rib draw" pathLength="1" style="--d:2.1s" d="M8 0H80"/></g>
+    </svg>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track"><span>Potimarron</span><span>Cèpes</span><span>Poire</span><span>Betterave</span><span>Truite</span><span>Noisette</span><span>Sauge</span><span>Pomme</span><span>Potimarron</span><span>Cèpes</span><span>Poire</span><span>Betterave</span><span>Truite</span><span>Noisette</span><span>Sauge</span><span>Pomme</span></div></div>
+
+  <section id="carte" class="carte">
+    <div class="wrap">
+      <div class="reveal">
+        <h2>La carte</h2>
+        <p class="carte-intro">Elle change chaque semaine, selon le marché. Menu du midi à 24 € (entrée + plat ou plat + dessert).</p>
+      </div>
+      <div class="carte-tools">
+        <div class="tabs" role="tablist" aria-label="Catégories de la carte">
+          <button role="tab" class="tab active" aria-selected="true" aria-controls="entrees" id="t-entrees">Entrées</button><button role="tab" class="tab" aria-selected="false" aria-controls="plats" id="t-plats">Plats</button><button role="tab" class="tab" aria-selected="false" aria-controls="desserts" id="t-desserts">Desserts</button><button role="tab" class="tab" aria-selected="false" aria-controls="boissons" id="t-boissons">Boissons</button><span class="ink" aria-hidden="true"></span>
+        </div>
+        <label class="switch"><input type="checkbox" id="veg"><span class="knob" aria-hidden="true"></span>Végétarien uniquement</label>
+      </div>
+    <div class="panel active" id="entrees" role="tabpanel" aria-labelledby="t-entrees">
+      <article class="item" data-veg><h3>Velouté de potimarron <span class="veg">Végé</span></h3><span class="dots"></span><span class="price">9 €</span><p>Huile de noisette, graines torréfiées</p></article>
+      <article class="item" data-veg><h3>Betterave rôtie <span class="veg">Végé</span></h3><span class="dots"></span><span class="price">11 €</span><p>Chèvre frais, noix, vinaigre de cidre</p></article>
+      <article class="item" data-veg><h3>Œuf mollet <span class="veg">Végé</span></h3><span class="dots"></span><span class="price">10 €</span><p>Crème de champignons, croûtons au beurre noisette</p></article>
+      <article class="item"><h3>Tartare de truite</h3><span class="dots"></span><span class="price">13 €</span><p>Pomme verte, aneth, citron</p></article>
+    </div>
+    <div class="panel" id="plats" role="tabpanel" aria-labelledby="t-plats" hidden>
+      <article class="item" data-veg><h3>Risotto aux cèpes <span class="veg">Végé</span></h3><span class="dots"></span><span class="price">21 €</span><p>Parmesan 24 mois, persil plat</p></article>
+      <article class="item"><h3>Dos de cabillaud</h3><span class="dots"></span><span class="price">24 €</span><p>Purée de céleri, beurre blanc au citron</p></article>
+      <article class="item"><h3>Poulet fermier rôti</h3><span class="dots"></span><span class="price">22 €</span><p>Légumes racines, jus corsé à la sauge</p></article>
+      <article class="item"><h3>Onglet de bœuf</h3><span class="dots"></span><span class="price">26 €</span><p>Pommes de terre grenaille, sauce échalote</p></article>
+    </div>
+    <div class="panel" id="desserts" role="tabpanel" aria-labelledby="t-desserts" hidden>
+      <article class="item" data-veg><h3>Tarte fine aux poires</h3><span class="dots"></span><span class="price">9 €</span><p>Crème d’amande, glace vanille</p></article>
+      <article class="item" data-veg><h3>Mousse au chocolat noir</h3><span class="dots"></span><span class="price">8 €</span><p>Fleur de sel, huile d’olive</p></article>
+      <article class="item" data-veg><h3>Panna cotta</h3><span class="dots"></span><span class="price">8 €</span><p>Coulis de fruits rouges</p></article>
+      <article class="item" data-veg><h3>Assiette de fromages</h3><span class="dots"></span><span class="price">11 €</span><p>Trois fromages affinés de la région</p></article>
+    </div>
+    <div class="panel" id="boissons" role="tabpanel" aria-labelledby="t-boissons" hidden>
+      <article class="item" data-veg><h3>Vins au verre</h3><span class="dots"></span><span class="price">5 à 7 €</span><p>Blanc, rouge ou rosé, sélection du moment</p></article>
+      <article class="item" data-veg><h3>Bière artisanale</h3><span class="dots"></span><span class="price">4,50 €</span><p>Pression locale, 25 cl</p></article>
+      <article class="item" data-veg><h3>Limonade maison</h3><span class="dots"></span><span class="price">4 €</span><p>Citron, sauge, eau pétillante</p></article>
+      <article class="item" data-veg><h3>Café ou thé</h3><span class="dots"></span><span class="price">2,50 €</span><p>Torréfaction locale</p></article>
+    </div>
+    </div>
   </section>
 
   <section id="galerie" class="section">
-    <h2>Dans l'assiette</h2>
-    <p class="intro">Quelques plats de la carte en ce moment, préparés chaque jour avec les produits du marché.</p>
+    <div class="head reveal">
+      <h2>Dans l’assiette</h2>
+      <p class="intro">Quelques plats de la carte en ce moment, préparés chaque jour avec les produits du marché.</p>
+    </div>
     <div class="gallery">
-      <figure><div class="frame"><img src="images/veloute-potimarron.jpg" alt="Velouté de potimarron" loading="lazy" width="800" height="1000"></div><figcaption>Velouté de potimarron</figcaption></figure>
-      <figure><div class="frame"><img src="images/betterave-chevre.jpg" alt="Betterave rôtie" loading="lazy" width="800" height="1000"></div><figcaption>Betterave rôtie</figcaption></figure>
-      <figure><div class="frame"><img src="images/risotto-cepes.jpg" alt="Risotto aux cèpes" loading="lazy" width="800" height="1000"></div><figcaption>Risotto aux cèpes</figcaption></figure>
-      <figure><div class="frame"><img src="images/cabillaud-celeri.jpg" alt="Dos de cabillaud" loading="lazy" width="800" height="1000"></div><figcaption>Dos de cabillaud</figcaption></figure>
-      <figure><div class="frame"><img src="images/tarte-poires.jpg" alt="Tarte fine aux poires" loading="lazy" width="800" height="1000"></div><figcaption>Tarte fine aux poires</figcaption></figure>
-      <figure><div class="frame"><img src="images/mousse-chocolat.jpg" alt="Mousse au chocolat noir" loading="lazy" width="800" height="1000"></div><figcaption>Mousse au chocolat noir</figcaption></figure>
+      <figure><div class="frame"><img src="images/veloute-potimarron.jpg" alt="Velouté de potimarron" loading="lazy" width="800" height="1000"></div><figcaption><span>Velouté de potimarron</span><small>Entrée</small></figcaption></figure>
+      <figure><div class="frame"><img src="images/betterave-chevre.jpg" alt="Betterave rôtie" loading="lazy" width="800" height="1000"></div><figcaption><span>Betterave rôtie</span><small>Entrée</small></figcaption></figure>
+      <figure><div class="frame"><img src="images/risotto-cepes.jpg" alt="Risotto aux cèpes" loading="lazy" width="800" height="1000"></div><figcaption><span>Risotto aux cèpes</span><small>Plat</small></figcaption></figure>
+      <figure><div class="frame"><img src="images/cabillaud-celeri.jpg" alt="Dos de cabillaud" loading="lazy" width="800" height="1000"></div><figcaption><span>Dos de cabillaud</span><small>Plat</small></figcaption></figure>
+      <figure><div class="frame"><img src="images/tarte-poires.jpg" alt="Tarte fine aux poires" loading="lazy" width="800" height="1000"></div><figcaption><span>Tarte fine aux poires</span><small>Dessert</small></figcaption></figure>
+      <figure><div class="frame"><img src="images/mousse-chocolat.jpg" alt="Mousse au chocolat noir" loading="lazy" width="800" height="1000"></div><figcaption><span>Mousse au chocolat noir</span><small>Dessert</small></figcaption></figure>
     </div>
   </section>
 
-  <section id="carte" class="section">
-    <h2>La carte</h2>
-    <p class="intro">Elle change chaque semaine, selon le marché. Menu du midi à 24 € (entrée + plat ou plat + dessert).</p>
-
-    <div class="tabs" role="tablist" aria-label="Catégories de la carte">
-      <button role="tab" class="tab active" aria-selected="true" aria-controls="entrees" id="t-entrees">Entrées</button>
-      <button role="tab" class="tab" aria-selected="false" aria-controls="plats" id="t-plats">Plats</button>
-      <button role="tab" class="tab" aria-selected="false" aria-controls="desserts" id="t-desserts">Desserts</button>
-      <button role="tab" class="tab" aria-selected="false" aria-controls="boissons" id="t-boissons">Boissons</button>
-    </div>
-
-    <label class="veg-toggle"><input type="checkbox" id="veg"> Afficher uniquement les plats végétariens</label>
-
-    <div class="panel active" id="entrees" role="tabpanel" aria-labelledby="t-entrees">
-      <article data-veg><div><h3>Velouté de potimarron <span class="veg">Végé</span></h3><p>Huile de noisette, graines torréfiées</p></div><span>9 €</span></article>
-      <article data-veg><div><h3>Betterave rôtie <span class="veg">Végé</span></h3><p>Chèvre frais, noix, vinaigre de cidre</p></div><span>11 €</span></article>
-      <article data-veg><div><h3>Œuf mollet <span class="veg">Végé</span></h3><p>Crème de champignons, croûtons au beurre noisette</p></div><span>10 €</span></article>
-      <article><div><h3>Tartare de truite</h3><p>Pomme verte, aneth, citron</p></div><span>13 €</span></article>
-    </div>
-
-    <div class="panel" id="plats" role="tabpanel" aria-labelledby="t-plats" hidden>
-      <article data-veg><div><h3>Risotto aux cèpes <span class="veg">Végé</span></h3><p>Parmesan 24 mois, persil plat</p></div><span>21 €</span></article>
-      <article><div><h3>Dos de cabillaud</h3><p>Purée de céleri, beurre blanc au citron</p></div><span>24 €</span></article>
-      <article><div><h3>Poulet fermier rôti</h3><p>Légumes racines, jus corsé à la sauge</p></div><span>22 €</span></article>
-      <article><div><h3>Onglet de bœuf</h3><p>Pommes de terre grenaille, sauce échalote</p></div><span>26 €</span></article>
-    </div>
-
-    <div class="panel" id="desserts" role="tabpanel" aria-labelledby="t-desserts" hidden>
-      <article data-veg><div><h3>Tarte fine aux poires</h3><p>Crème d'amande, glace vanille</p></div><span>9 €</span></article>
-      <article data-veg><div><h3>Mousse au chocolat noir</h3><p>Fleur de sel, huile d'olive</p></div><span>8 €</span></article>
-      <article data-veg><div><h3>Panna cotta</h3><p>Coulis de fruits rouges</p></div><span>8 €</span></article>
-      <article data-veg><div><h3>Assiette de fromages</h3><p>Trois fromages affinés de la région</p></div><span>11 €</span></article>
-    </div>
-
-    <div class="panel" id="boissons" role="tabpanel" aria-labelledby="t-boissons" hidden>
-      <article data-veg><div><h3>Vins au verre</h3><p>Blanc, rouge ou rosé, sélection du moment</p></div><span>5 à 7 €</span></article>
-      <article data-veg><div><h3>Bière artisanale</h3><p>Pression locale, 25 cl</p></div><span>4,50 €</span></article>
-      <article data-veg><div><h3>Limonade maison</h3><p>Citron, sauge, eau pétillante</p></div><span>4 €</span></article>
-      <article data-veg><div><h3>Café ou thé</h3><p>Torréfaction locale</p></div><span>2,50 €</span></article>
+  <section id="histoire" class="section histoire">
+    <blockquote class="quote reveal">« Faire peu de plats, mais les faire bien. »</blockquote>
+    <div class="story reveal">
+      <h2>Notre histoire</h2>
+      <p>Sauge est née d’une envie simple : cuisiner ce que la saison offre, sans détour. Camille, en cuisine, travaille avec une poignée de producteurs que l’équipe connaît par leur prénom.</p>
+      <p>La carte tient sur une page, parce qu’une carte courte permet de tout cuisiner à la minute.</p>
+      <dl class="stats">
+        <div><dt><span class="count" data-to="50">50</span> km</dt><dd>rayon de nos producteurs</dd></div>
+        <div><dt><span class="count" data-to="12">12</span></dt><dd>producteurs partenaires</dd></div>
+        <div><dt><span class="count" data-to="52">52</span></dt><dd>cartes différentes par an</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="histoire" class="section">
-    <h2>Notre histoire</h2>
-    <div class="story">
-      <p>Sauge est née d'une envie simple : cuisiner ce que la saison offre, sans détour. Camille, en cuisine, travaille avec une poignée de producteurs que l'équipe connaît par leur prénom.</p>
-      <p>La carte tient sur une page, parce qu'une carte courte permet de tout cuisiner à la minute. Nous préférons faire peu de plats, mais les faire bien.</p>
-    </div>
-  </section>
-
-  <section id="reserver" class="section">
-    <h2>Réserver</h2>
-    <p class="intro">Réponse par e-mail sous quelques heures. Pour plus de 8 personnes, appelez-nous.<span class="demo">Site de démonstration : votre demande est envoyée à son créateur, aucune table n’est réservée.</span></p>
-    <form id="resa" novalidate>
-      <!-- À MODIFIER : remplacez VOTRE_CLE_ICI par votre clé Web3Forms (la même que pour le portfolio) -->
-      <input type="hidden" name="access_key" value="VOTRE_CLE_ICI">
-      <input type="hidden" name="subject" value="Nouvelle réservation (démo Sauge)">
-      <input type="hidden" name="from_name" value="Démo restaurant Sauge">
-      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
-      <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
-      <label>Date<input type="date" name="date" required><small class="hint" id="date-hint"></small></label>
-      <label>Heure
-        <select name="heure" required>
-          <option value="">Choisir</option>
-          <option>12:00</option><option>12:30</option><option>13:00</option>
-          <option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
-        </select>
-      </label>
-      <label>Personnes<input type="number" name="personnes" min="1" max="8" value="2" required></label>
-      <button class="btn" type="submit">Envoyer la demande</button>
-      <p id="msg" role="status" aria-live="polite"></p>
-    </form>
-  </section>
-
-  <section id="infos" class="section">
-    <h2>Infos pratiques</h2>
-    <div class="infos">
-      <div>
-        <h3>Adresse</h3>
-        <p>12 rue des Tilleuls<br>00000 Ville</p>
-        <p>01 23 45 67 89<br>bonjour@sauge-restaurant.fr</p>
+  <section id="reserver" class="reserver">
+    <div class="wrap res-grid">
+      <div class="res-form reveal">
+        <h2>Réserver</h2>
+        <p class="intro">Réponse par e-mail sous quelques heures. Pour plus de 8 personnes, appelez-nous.<span class="demo">Site de démonstration : votre demande est envoyée à son créateur, aucune table n’est réservée.</span></p>
+        <form id="resa" novalidate>
+          <!-- À MODIFIER (facultatif) : remplacez VOTRE_CLE_ICI par une clé Web3Forms pour activer l’envoi -->
+          <input type="hidden" name="access_key" value="VOTRE_CLE_ICI">
+          <input type="hidden" name="subject" value="Nouvelle réservation (démo Sauge)">
+          <input type="hidden" name="from_name" value="Démo restaurant Sauge">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+          <label>Date<input type="date" name="date" required><small class="hint" id="date-hint"></small></label>
+          <label>Heure<select name="heure" required><option value="">Choisir</option></select></label>
+          <label>Personnes<input type="number" name="personnes" min="1" max="8" value="2" required></label>
+          <button class="btn" type="submit">Envoyer la demande</button>
+          <p id="msg" role="status" aria-live="polite"></p>
+        </form>
       </div>
-      <div>
-        <h3>Horaires</h3>
-        <p>Mardi au vendredi : 12h–14h et 19h30–21h30<br>Samedi : 19h30–22h<br>Fermé dimanche et lundi</p>
-      </div>
+      <aside class="ardoise reveal" aria-label="Menu de la semaine">
+        <p class="ard-title">L’ardoise de la semaine</p>
+        <dl>
+          <dt>Entrée</dt><dd>Velouté de potimarron</dd>
+          <dt>Plat</dt><dd>Poulet fermier, jus à la sauge</dd>
+          <dt>Dessert</dt><dd>Tarte fine aux poires</dd>
+        </dl>
+        <p class="ard-price">Menu du midi · 24 €</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="infos" class="section infos">
+    <div class="reveal">
+      <h2>Infos pratiques</h2>
+      <p>12 rue des Tilleuls<br>00000 Ville</p>
+      <p>01 23 45 67 89<br>bonjour@sauge-restaurant.fr</p>
+    </div>
+    <div class="reveal">
+      <h3>Horaires</h3>
+      <ul class="hours">
+          <li data-day="2"><span>Mardi</span><span>12h–14h · 19h30–21h30</span></li>
+          <li data-day="3"><span>Mercredi</span><span>12h–14h · 19h30–21h30</span></li>
+          <li data-day="4"><span>Jeudi</span><span>12h–14h · 19h30–21h30</span></li>
+          <li data-day="5"><span>Vendredi</span><span>12h–14h · 19h30–21h30</span></li>
+          <li data-day="6"><span>Samedi</span><span>19h30–22h</span></li>
+          <li data-day="0"><span>Dimanche</span><span>Fermé</span></li>
+          <li data-day="1"><span>Lundi</span><span>Fermé</span></li>
+      </ul>
     </div>
   </section>
 </main>
 
+<a class="float-cta" href="#reserver">Réserver</a>
+
 <footer>
-  <p>© 2026 Sauge. Site de démonstration.</p>
-  <p>Site de démonstration réalisé par <a href="https://roan-web.github.io/">Roan</a></p>
+  <span class="logo">Sauge</span>
+  <p>© 2026 Sauge · Site de démonstration réalisé par <a href="https://roan-web.github.io/">Roan</a></p>
 </footer>
 
 <script src="script.js"></script>
